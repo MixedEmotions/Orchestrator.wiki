@@ -62,8 +62,8 @@ Then the output would be:
       "sentiment": 1,
       "author": "someguy",
       "audioAnalysis":  {
-                "arousal":3,
-                "valence": 5,
+                "arousal": 1,
+                "valence": 3,
                 "text": "first sentence"
              }
     },
@@ -74,7 +74,7 @@ Then the output would be:
       "audioAnalysis":  {
                 "arousal":3,
                 "valence": 5,
-                "text": "first sentence"
+                "text": "second sentence"
              }
     }
     ]
