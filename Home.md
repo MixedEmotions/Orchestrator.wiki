@@ -1,8 +1,10 @@
 Welcome to the Orchestrator wiki!
 
-Advanced Examples
+# Advanced Examples
 
-# Using pivots (similar to a flatmap)
+## Upload a file using POST
+
+## Using pivots (similar to a flatmap)
 
 This should be used when the output of a module returns an array of results and each of those results should be processed separately in subsequent steps of the Orchestrator pipeline.
 
