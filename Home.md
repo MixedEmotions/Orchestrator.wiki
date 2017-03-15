@@ -1,6 +1,6 @@
 Welcome to the Orchestrator wiki!
 
-# Advanced Examples
+# Advanced Configuration Examples
 
 ## Upload a file using POST
 
